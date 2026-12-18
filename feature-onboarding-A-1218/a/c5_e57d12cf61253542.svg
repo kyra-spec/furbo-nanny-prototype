@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Features/Chat" clip-path="url(#clip0_0_298)">
+<g id="Vector">
+</g>
+<path id="Subtract" d="M29.3333 15.0541C29.3333 21.1592 23.3638 26.1083 16 26.1083C14.6383 26.1083 13.3243 25.939 12.0869 25.6246C12.0406 25.6632 11.9877 25.6961 11.9285 25.7217L6.77023 27.9489C6.30521 28.1496 5.80151 27.7448 5.86768 27.2234L6.43479 22.7552C4.10264 20.7646 2.66667 18.0484 2.66667 15.0541C2.66667 8.9491 8.6362 4 16 4C23.3638 4 29.3333 8.9491 29.3333 15.0541ZM11.6667 12C11.1144 12 10.6667 12.4477 10.6667 13C10.6667 13.5523 11.1144 14 11.6667 14H21.2717C21.824 14 22.2717 13.5523 22.2717 13C22.2717 12.4477 21.824 12 21.2717 12H11.6667ZM11.6667 17.0025C11.1144 17.0025 10.6667 17.4503 10.6667 18.0025C10.6667 18.5548 11.1144 19.0025 11.6667 19.0025H17.4034C17.9557 19.0025 18.4034 18.5548 18.4034 18.0025C18.4034 17.4503 17.9557 17.0025 17.4034 17.0025H11.6667Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_298)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_298" x1="2.66667" y1="4.68575" x2="26.5506" y2="30.5211" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9B75FB"/>
+<stop offset="1" stop-color="#5197D8"/>
+</linearGradient>
+<clipPath id="clip0_0_298">
+<rect width="32" height="32" fill="white"/>
+</clipPath>
+</defs>
+</svg>

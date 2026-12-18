@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="34.6667" height="38.6667" viewBox="0 0 34.6667 38.6667" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Icon/Features/Alert">
+<g id="Vector">
+</g>
+<g id="Vector_2">
+<use xlink:href="#stroke0_0_304" fill="url(#paint0_linear_0_304)"/>
+<use xlink:href="#stroke1_0_304" fill="url(#paint1_linear_0_304)"/>
+<mask id="stroke2_0_304" maskUnits="userSpaceOnUse" x="0" y="-5.96046e-08" width="35" height="39" fill="black">
+<rect fill="white" y="-5.96046e-08" width="35" height="39"/>
+<use xlink:href="#stroke0_0_304"/>
+<use xlink:href="#stroke1_0_304"/>
+</mask>
+<path d="M4 29.4309C4 28.1916 4.99492 27.187 6.22222 27.187H28.4444C29.6717 27.187 30.6667 28.1916 30.6667 29.4309C30.6667 30.6702 29.6717 31.6748 28.4444 31.6748H20.2963C20.2963 33.3272 18.9697 34.6667 17.3333 34.6667C15.6969 34.6667 14.3704 33.3272 14.3704 31.6748H6.22222C4.99492 31.6748 4 30.6702 4 29.4309ZM20.2963 6.99187C20.2963 7.13607 20.2862 7.2779 20.2667 7.41665C24.5656 8.69437 27.7037 12.7088 27.7037 17.4634V24.9431H6.96296V17.4634C6.96296 12.7088 10.1011 8.69437 14.4 7.41665C14.3805 7.2779 14.3704 7.13607 14.3704 6.99187C14.3704 5.33951 15.6969 4 17.3333 4C18.9697 4 20.2963 5.33951 20.2963 6.99187Z" stroke-width="8" stroke="white" mask="url(#stroke2_0_304)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_304" x1="4" y1="4.87619" x2="34.1913" y2="30.436" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9B75FB"/>
+<stop offset="1" stop-color="#5197D8"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_304" x1="4" y1="4.87619" x2="34.1913" y2="30.436" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9B75FB"/>
+<stop offset="1" stop-color="#5197D8"/>
+</linearGradient>
+<path id="stroke0_0_304" d="M6.22222 27.187C4.99492 27.187 4 28.1916 4 29.4309C4 30.6702 4.99492 31.6748 6.22222 31.6748H14.3704C14.3704 33.3272 15.6969 34.6667 17.3333 34.6667C18.9697 34.6667 20.2963 33.3272 20.2963 31.6748H28.4444C29.6717 31.6748 30.6667 30.6702 30.6667 29.4309C30.6667 28.1916 29.6717 27.187 28.4444 27.187H6.22222Z"/>
+<path id="stroke1_0_304" d="M20.2667 7.41665C20.2862 7.2779 20.2963 7.13607 20.2963 6.99187C20.2963 5.33951 18.9697 4 17.3333 4C15.6969 4 14.3704 5.33951 14.3704 6.99187C14.3704 7.13607 14.3805 7.2779 14.4 7.41665C10.1011 8.69437 6.96296 12.7088 6.96296 17.4634V24.9431H27.7037V17.4634C27.7037 12.7088 24.5656 8.69437 20.2667 7.41665Z"/>
+</defs>
+</svg>
