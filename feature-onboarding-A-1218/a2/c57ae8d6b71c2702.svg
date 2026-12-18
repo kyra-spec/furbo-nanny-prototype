@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="316.5" height="317.5" viewBox="0 0 316.5 317.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Union" filter="url(#filter0_f_0_332)">
+<path d="M251.25 7.25C266.714 7.25 279.25 19.786 279.25 35.25V54.25H281.25C296.714 54.25 309.25 66.786 309.25 82.25V282.25C309.25 297.714 296.714 310.25 281.25 310.25H35.25C19.786 310.25 7.25 297.714 7.25 282.25V82.25C7.25 66.786 19.786 54.25 35.25 54.25H36.25V35.25C36.25 19.786 48.786 7.25 64.25 7.25H251.25Z" stroke-width="4.5" stroke="url(#paint0_linear_0_332)"/>
+</g>
+<defs>
+<filter id="filter0_f_0_332" x="0" y="0" width="316.5" height="317.5" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2.5" result="effect1_foregroundBlur_0_332"/>
+</filter>
+<linearGradient id="paint0_linear_0_332" x1="47.9038" y1="59.2542" x2="278.085" y2="294.484" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFC601"/>
+<stop offset="0.279357" stop-color="#FFB58A"/>
+<stop offset="0.533796" stop-color="#DFB2FF"/>
+<stop offset="0.816188" stop-color="#5197D8"/>
+<stop offset="1" stop-color="#329CFF"/>
+</linearGradient>
+</defs>
+</svg>
